@@ -8,6 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @MapperScan("com.user.mapper")
 public class UserManagerApplication {
     public static void main(String[] args) {
+
         SpringApplication.run(UserManagerApplication.class, args);
     }
 }

@@ -13,7 +13,7 @@
     <artifactId>user-manager</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>user-manager</name>
-    <description>用户管理后端系统1</description>
+    <description>用户管理后端系统2</description>
 
     <properties>
         <java.version>17</java.version>
